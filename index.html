@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Games & Resources (게임 및 자료)</title>
     <style>
+        /* Extracting key colors from Final A Side.jpg */
         :root {
-            --bg-color: #0f172a;
-            --card-bg: #1e293b;
-            --text-color: #f8fafc;
-            --accent-kids: #ff4757;
-            --accent-parents: #2ed573;
-            --btn-hover: #374151;
+            --bg-color: #faf5ef;    /* Cream card background */
+            --card-bg: #ffffff;      /* Clean white card backgrounds for clarity */
+            --text-color: #002f1a;   /* Dark green text on the card */
+            --accent-main: #0a5a3a;   /* Teacher Jay's main bright green */
+            --btn-hover: #e0e0e0;     /* Simple hover color */
         }
 
         * {
@@ -48,7 +48,8 @@
         }
 
         .header p {
-            color: #94a3b8;
+            color: var(--text-color);
+            opacity: 0.8; /* Subtle sub-header text, still green */
             font-size: 0.95rem;
         }
 
@@ -57,13 +58,14 @@
             font-size: 0.9rem;
             text-transform: uppercase;
             letter-spacing: 1px;
-            color: #64748b;
+            color: var(--text-color);
+            opacity: 0.6; /* Softer section title */
             margin: 20px 0 10px 5px;
         }
 
         .link-card {
             background-color: var(--card-bg);
-            border: 2px solid transparent;
+            border: 2px solid var(--accent-main); /* Uniform main green border */
             border-radius: 16px;
             padding: 16px;
             margin-bottom: 12px;
@@ -79,21 +81,13 @@
             transform: scale(0.98);
         }
 
-        .kids-btn {
-            border-color: var(--accent-kids);
-            background: linear-gradient(135deg, #1e293b 0%, #2e1e3b 100%);
-        }
-        .kids-btn .icon {
-            background-color: var(--accent-kids);
+        /* Simplified button classes for uniform style across sections */
+        .kids-btn, .parents-btn {
+            border-color: var(--accent-main);
+            background-color: var(--card-bg);
         }
 
-        .parents-btn {
-            border-color: var(--accent-parents);
-        }
-        .parents-btn .icon {
-            background-color: var(--accent-parents);
-        }
-
+        /* Keep different icons as visual cues, but all within green badges */
         .icon {
             font-size: 1.5rem;
             width: 45px;
@@ -104,6 +98,8 @@
             border-radius: 12px;
             margin-right: 15px;
             flex-shrink: 0;
+            background-color: var(--accent-main); /* All icon badges are bright green */
+            color: #ffffff; /* Icons themselves are white inside the badge */
         }
 
         .info {
@@ -114,11 +110,13 @@
             font-weight: 700;
             font-size: 1.1rem;
             margin-bottom: 2px;
+            color: var(--text-color); /* Dark green titles */
         }
 
         .info .desc {
             font-size: 0.85rem;
-            color: #94a3b8;
+            color: var(--text-color); /* Dark green description text */
+            opacity: 0.8;
         }
     </style>
 </head>
