@@ -8,6 +8,7 @@
         /* Extracting key colors from Final A Side.jpg */
         :root {
             --bg-color: #faf5ef;    /* Cream card background */
+            --bg-color2: #e1e7eb;    /* Cream card background */
             --card-bg: #ffffff;      /* Clean white card backgrounds for clarity */
             --text-color: #002f1a;   /* Dark green text on the card */
             --accent-main: #0a5a3a;   /* Teacher Jay's main bright green */
@@ -22,7 +23,7 @@
         }
 
         body {
-            background-color: #e1e7eb;
+            background-color: var(--bg-color2);
             color: var(--text-color);
             display: flex;
             justify-content: center;
@@ -61,7 +62,7 @@
             color: var(--text-color);
             opacity: 0.6; /* Softer section title */
             margin: 20px 0 10px 5px;
-	    font-weight: bold;
+            font-weight: bold;
         }
 
         .link-card {
